@@ -1,0 +1,14 @@
+# Explicit allowlist. Keep vehicle data out of the repository.
+*
+!/.gitignore
+!/README.md
+!/docs/
+!/docs/amap.md
+!/docs/split.md
+!/docs/engineering.md
+!/tools/
+!/tools/check_apks.py
+!/tests/
+!/tests/test_report.py
+!/examples/
+!/examples/StatusBarBackdrop.java
